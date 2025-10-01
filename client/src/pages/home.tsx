@@ -48,7 +48,7 @@ export default function Home() {
             <img 
               src={literatiLogo} 
               alt="Literati" 
-              className="h-8 w-auto"
+              className="h-24 w-auto"
             />
           </div>
         </header>
