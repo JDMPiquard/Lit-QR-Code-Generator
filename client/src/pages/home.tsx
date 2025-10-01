@@ -83,12 +83,12 @@ export default function Home() {
 
           {/* Wishlist URL Display */}
           <div className="max-w-xl mx-auto">
-            <p className="text-sm font-semibold text-literati-purple uppercase tracking-wider mb-2">
+            <p className="text-xs font-semibold text-literati-purple uppercase tracking-wider mb-1">
               Wishlist URL
             </p>
-            <div className="bg-literati-light border-2 border-literati-purple rounded-lg p-4 inline-block">
+            <div className="bg-literati-light border border-literati-purple rounded p-2 inline-block">
               <p
-                className="text-base md:text-lg font-mono text-literati-dark break-all"
+                className="text-xs font-mono text-literati-dark whitespace-nowrap"
                 data-testid="text-wishlist-url"
               >
                 {finalUrl}
