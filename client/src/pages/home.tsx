@@ -41,7 +41,7 @@ export default function Home() {
         <div className="corner-decoration bottom-right no-print"></div>
 
         {/* Header Section */}
-        <header className="text-center mb-12">
+        <header className="text-center mb-12 print-header">
           {/* Literati Logo/Brand */}
           <div className="inline-flex items-center justify-center mb-6">
             <div className="w-16 h-16 bg-literati-purple rounded-full flex items-center justify-center shadow-lg">
@@ -56,7 +56,7 @@ export default function Home() {
         </header>
 
         {/* Hero Text Section */}
-        <section className="text-center mb-16">
+        <section className="text-center mb-16 print-hero">
           <h2 className="text-3xl md:text-4xl font-bold text-literati-dark mb-4 px-4" data-testid="text-hero">
             Contribute to our classroom's wishlist!
           </h2>
@@ -66,7 +66,7 @@ export default function Home() {
         </section>
 
         {/* QR Code Section */}
-        <section className="text-center mb-12 qr-container">
+        <section className="text-center mb-12 qr-container print-qr-section">
           {/* QR Code Container */}
           <div className="flex justify-center mb-8">
             <div className="qr-code-wrapper" data-testid="qr-code-container">
@@ -98,7 +98,7 @@ export default function Home() {
         </section>
 
         {/* Instructions Section */}
-        <section className="border-t-2 border-literati-light pt-8 mt-12">
+        <section className="border-t-2 border-literati-light pt-8 mt-12 print-instructions">
           <div className="text-center">
             <h3 className="text-xl font-bold text-literati-dark mb-4" data-testid="text-instructions-title">
               How to Contribute
@@ -138,7 +138,7 @@ export default function Home() {
         </section>
 
         {/* Footer */}
-        <footer className="text-center mt-12 pt-6 border-t border-gray-200">
+        <footer className="text-center mt-12 pt-6 border-t border-gray-200 print-footer">
           <p className="text-sm text-gray-500 mb-2" data-testid="text-footer">
             Thank you for supporting literacy in our classroom!
           </p>
