@@ -2,6 +2,7 @@ import { useLocation } from "wouter";
 import { QRCodeSVG } from "qrcode.react";
 import { BookOpen, Heart, Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import literatiLogo from "@assets/Literati Logo 01_1759358313994.png";
 
 export default function Home() {
   const [location] = useLocation();
@@ -45,7 +46,7 @@ export default function Home() {
           {/* Literati Logo */}
           <div className="inline-flex items-center justify-center mb-2">
             <img 
-              src="/attached_assets/Literati Logo 01_1759358313994.png" 
+              src={literatiLogo} 
               alt="Literati" 
               className="h-8 w-auto"
             />
