@@ -41,18 +41,15 @@ export default function Home() {
         <div className="corner-decoration bottom-right no-print"></div>
 
         {/* Header Section */}
-        <header className="text-center mb-12 print-header">
-          {/* Literati Logo/Brand */}
-          <div className="inline-flex items-center justify-center mb-6">
-            <div className="w-16 h-16 bg-literati-purple rounded-full flex items-center justify-center shadow-lg">
-              <BookOpen className="h-10 w-10 text-white" />
-            </div>
+        <header className="text-center mb-4 print-header">
+          {/* Literati Logo */}
+          <div className="inline-flex items-center justify-center mb-2">
+            <img 
+              src="/attached_assets/Literati Logo 01_1759358313994.png" 
+              alt="Literati" 
+              className="h-8 w-auto"
+            />
           </div>
-
-          <h1 className="text-4xl md:text-5xl font-extrabold text-literati-dark mb-3 leading-tight" data-testid="text-title">
-            Literati <span className="text-literati-purple">Classroom</span>
-          </h1>
-          <div className="w-24 h-1 bg-literati-green mx-auto rounded-full"></div>
         </header>
 
         {/* Hero Text Section */}
